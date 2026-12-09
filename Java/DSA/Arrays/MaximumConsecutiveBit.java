@@ -10,25 +10,7 @@ public class MaximumConsecutiveBit {
     public static void main(String[] args) {
         int arr[] = { 0, 0, 0, 0 };
 
-        System.out.println(findMaxConsecutiveOnes(arr));
-    }
-
-    private static int findMaxConsecutiveOnes(int[] arr) {
-        if (arr == null || arr.length == 0) {
-            return -1;
-        }
-        int max = 0, count = 0;
-
-        for (int curr : arr) {
-            if (curr == 1) {
-                count++;
-            } else {
-                max = Math.max(max, count);
-                count = 0;
-            }
-        }
-
-        return max = Math.max(max, count);
+        System.out.println(findMaxConsBit(arr));
     }
 
     private static int findMaxConsBit(int[] arr) {
