@@ -15,7 +15,7 @@ public class MaximumProductTriplet {
     }
 
     private static int maxProductTriplet(int[] arr) {
-        if (arr == null) {
+        if (arr == null || arr.length < 3) {
             return 0;
         }
 
