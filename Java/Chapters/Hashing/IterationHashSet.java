@@ -14,11 +14,11 @@ public class IterationHashSet {
         hs.add(1);
         hs.add(2);
 
-        Iterator it = hs.iterator();
+        Iterator<Integer> it = hs.iterator();
 
-        // while (it.hasNext()) {
-        // System.out.println(it.next());
-        // }
+        while (it.hasNext()) {
+            System.out.println(it.next());
+        }
 
         for (Integer its : hs) {
             System.out.println(its);
