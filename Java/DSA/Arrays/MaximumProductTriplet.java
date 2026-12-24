@@ -1,10 +1,19 @@
 package DSA.Arrays;
 
 /*
-You are given an integer array nums.
-Find three numbers whose product is maximum and return the maximum product.
+Problem: LC 628 - Maximum Product of Three Numbers
 
-Problem Link - https://leetcode.com/problems/maximum-product-of-three-numbers/description/
+Question: You are given an integer array nums. Find three numbers whose product is maximum and return the maximum product.
+
+Problem Link: https://leetcode.com/problems/maximum-product-of-three-numbers/description/
+
+Pattern / Tag: Greedy - Arrays (Order Statistics / Extremes Tracking)
+
+Solving Logic:
+- Core idea: To get the biggest product of three numbers, only two candidates matter: multiply the 3 largest numbers together, or multiply the 2 smallest (most negative) numbers with the largest number—because two negatives make a positive. Track those 5 values in one pass.
+- Edge cases: null or arrays with fewer than 3 elements return 0; duplicate extreme values shift cleanly through the cascading if/else-if checks.
+- Time Complexity: O(n)
+- Space Complexity: O(1)
 */
 
 public class MaximumProductTriplet {

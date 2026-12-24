@@ -1,9 +1,19 @@
 package DSA.Arrays;
 
 /*
-Given an array arr[] and an integer k, find the array after reversing every subarray of consecutive k elements in place. If the last subarray has fewer than k elements, reverse it as it is. Modify the array in place, do not return anything.
+Problem: Reverse an Array in Groups of Given Size
 
-Problem link - https://www.geeksforgeeks.org/dsa/reverse-an-array-in-groups-of-given-size/
+Question: Given an array arr[] and an integer k, find the array after reversing every subarray of consecutive k elements in place. If the last subarray has fewer than k elements, reverse it as it is. Modify the array in place, do not return anything.
+
+Problem Link: https://www.geeksforgeeks.org/dsa/reverse-an-array-in-groups-of-given-size/
+
+Pattern / Tag: Two Pointers - Arrays (Fixed Window Block Reversal)
+
+Solving Logic:
+- Core idea: Walk through the array and count elements in the current chunk. As soon as the chunk hits size k—or you reach the end of the array with a smaller leftover chunk—flip that slice in place using two pointers (start and end) and reset the counter to 0.
+- Edge cases: Returns right away if the array is null or k <= 1; leftover elements at the end (fewer than k) still get reversed on the last index.
+- Time Complexity: O(n)
+- Space Complexity: O(1)
 */
 
 import java.util.Arrays;

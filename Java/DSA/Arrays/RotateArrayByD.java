@@ -1,9 +1,19 @@
 package DSA.Arrays;
 
 /*
-Given an array of arr[] of size n, the task is to rotate the array elements to the left by d positions.
+Problem: Rotate an Array Left by d Positions
 
-Problem Link = https://www.geeksforgeeks.org/dsa/array-rotation/#naive-approach-rotate-one-by-one-on-d-time-and-o1-space
+Question: Given an array of arr[] of size n, the task is to rotate the array elements to the left by d positions.
+
+Problem Link: https://www.geeksforgeeks.org/dsa/array-rotation/#naive-approach-rotate-one-by-one-on-d-time-and-o1-space
+
+Pattern / Tag: Arrays - Array Rotation (Two Pointers / Reversal)
+
+Solving Logic:
+- Core idea: Rotating by n brings the array back to where it started, so first shrink d using d % arr.length. Then use two pointers to reverse the first d elements, reverse the remaining elements, and reverse the whole array—the flips put the elements in their rotated positions in place.
+- Edge cases: null array returns early; an empty array will throw ArithmeticException on d %= arr.length unless you check arr.length == 0 first; d larger than n wraps around safely via modulo.
+- Time Complexity: O(n)
+- Space Complexity: O(1)
 */
 
 import java.util.Arrays;

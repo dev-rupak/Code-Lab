@@ -1,10 +1,19 @@
 package DSA.Arrays;
 
 /*
-Given an integer array nums, move all 0's to the end of it while maintaining the relative order of the non-zero elements.
-Note that you must do this in-place without making a copy of the array.
+Problem: LC 283 - Move Zeroes
 
-Problem Link = https://leetcode.com/problems/move-zeroes/description/
+Question: Given an integer array nums, move all 0's to the end of it while maintaining the relative order of the non-zero elements. Note that you must do this in-place without making a copy of the array.
+
+Problem Link: https://leetcode.com/problems/move-zeroes/description/
+
+Pattern / Tag: Two Pointers - Arrays (In-Place Partitioning)
+
+Solving Logic:
+- Core idea: Keep a write pointer (count) pointing to the next spot where a non-zero number belongs. As i scans left to right, whenever you see a non-zero number, swap it with arr[count] and move count forward by 1—zeros automatically get pushed to the back while keeping non-zero order.
+- Edge cases: Returns early if the array is null or empty; all-zero or all-non-zero arrays still work (swapping an index with itself when i == count does no harm).
+- Time Complexity: O(n)
+- Space Complexity: O(1)
 */
 
 import java.util.Arrays;

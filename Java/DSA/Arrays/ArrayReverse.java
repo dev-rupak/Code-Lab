@@ -1,9 +1,19 @@
 package DSA.Arrays;
 
 /*
-Given an array of integers arr[], reverse the array in place.
+Problem: Reverse an Array in Place
 
-Problem Link - https://www.geeksforgeeks.org/dsa/program-to-reverse-an-array/
+Question: Given an array of integers arr[], reverse the array in place.
+
+Problem Link: https://www.geeksforgeeks.org/dsa/program-to-reverse-an-array/
+
+Pattern / Tag: Two Pointers - Arrays (In-Place Reversal)
+
+Solving Logic:
+- Core idea: Walk from index 0 up to the middle of the array and swap each front element with its mirror partner from the back (arr.length - 1 - i) using addition and subtraction so no extra array is needed.
+- Edge cases: Returns right away if arr is null; empty or 1-element arrays need 0 swaps; adding two very large ints can overflow int.
+- Time Complexity: O(n)
+- Space Complexity: O(1)
 */
 
 import java.util.Arrays;
